@@ -1,6 +1,15 @@
 ### Version 1 (MVP)
-* Create & save a post with free-text fields for mood, gratitude & reflections
-`As a user`
+```
+As a user,
+so I can save my posts,
+I want to be able to enter my diary entry and gratitude entry as posts.
+
+As a user,
+so I can review my wellbeing,
+I want to be able to see my previous posts.
+```
+
+
 
 
 ### Version 2
