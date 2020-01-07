@@ -2,7 +2,7 @@
 ```
 As a user,
 so I can save my posts,
-I want to be able to enter my diary entry and gratitude entry as posts.
+I want to be able to enter my diary entry and gratitude entry in free text fields.
 
 As a user,
 so I can review my wellbeing,
