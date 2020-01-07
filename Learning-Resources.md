@@ -3,3 +3,7 @@
 
 ### React Documentation Page
 [React Documentation](https://reactjs.org/docs/getting-started.html)
+
+### React Cheat Sheet
+react cheatsheet
+[React Cheat Sheet](https://devhints.io/react)
