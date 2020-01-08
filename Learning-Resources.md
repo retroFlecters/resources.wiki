@@ -13,3 +13,9 @@
 ### Setting up Jest for React Testing
 [Setting up Jest](https://www.robinwieruch.de/react-testing-jest)
 
+### Setting up Cypress for Next.js Testing
+[Setting up Cypress](https://buttercms.com/blog/how-to-test-nextjs-apps)
+
+### Setting up MaterialUI
+[Setting up MaterialUI](https://medium.com/codingthesmartway-com-blog/getting-started-with-material-ui-for-react-material-design-for-react-364b2688b555)
+
