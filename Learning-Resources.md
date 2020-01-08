@@ -6,3 +6,6 @@
 
 ### React Cheat Sheet
 [React Cheat Sheet](https://devhints.io/react)
+
+### Basics of Next.js
+[Basics of Next.js](https://dev.to/aurelkurtula/introduction-to-the-basics-of-nextjs-1loa)
