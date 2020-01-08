@@ -9,3 +9,7 @@
 
 ### Basics of Next.js
 [Basics of Next.js](https://dev.to/aurelkurtula/introduction-to-the-basics-of-nextjs-1loa)
+
+### Setting up Jest for React Testing
+[Setting up Jest](https://www.robinwieruch.de/react-testing-jest)
+
