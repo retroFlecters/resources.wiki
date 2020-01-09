@@ -16,6 +16,10 @@
 ### Setting up Cypress for Next.js Testing
 [Setting up Cypress](https://buttercms.com/blog/how-to-test-nextjs-apps)
 
+### Next crash course on YouTube
+[Next crash course](https://www.youtube.com/watch?v=IkOVe40Sy0U)
+
+
 ### Setting up MaterialUI
 [Setting up MaterialUI](https://medium.com/codingthesmartway-com-blog/getting-started-with-material-ui-for-react-material-design-for-react-364b2688b555)
 
