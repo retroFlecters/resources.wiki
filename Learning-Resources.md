@@ -19,6 +19,9 @@
 ### Next crash course on YouTube
 [Next crash course](https://www.youtube.com/watch?v=IkOVe40Sy0U)
 
+### Next tutorial
+[Next tutorial] (https://nextjs.org/learn/basics/getting-started)
+
 
 ### Setting up MaterialUI
 [Setting up MaterialUI](https://medium.com/codingthesmartway-com-blog/getting-started-with-material-ui-for-react-material-design-for-react-364b2688b555)
