@@ -20,7 +20,7 @@
 [Next crash course](https://www.youtube.com/watch?v=IkOVe40Sy0U)
 
 ### Next tutorial
-[Next tutorial] (https://nextjs.org/learn/basics/getting-started)
+[Next tutorial](https://nextjs.org/learn/basics/getting-started)
 
 
 ### Setting up MaterialUI
